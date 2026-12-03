@@ -61,13 +61,12 @@ API REST desenvolvida com Node.js, JavaScript e Express.
 
 ---
 
+
 ## 📜 Journey Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ronaldo-revyy&show_icons=true&bg_color=0D0D0D&title_color=C9AD76&text_color=D4C5A9&icon_color=E67E22&border_color=51432C" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ronaldo-revyy&layout=compact&bg_color=0D0D0D&title_color=C9AD76&text_color=D4C5A9&border_color=51432C" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ronaldo-revyy&theme=dark&background=0D1117&ring=C9AD76&fire=E67E22&currStreakLabel=C9AD76" width="90%" />
 
 </div>
 
@@ -77,7 +76,7 @@ API REST desenvolvida com Node.js, JavaScript e Express.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ronaldo-revyy&bg_color=0D0D0D&color=C9AD76&line=E67E22&point=FFD700&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ronaldo-revyy&theme=github-dark&color=C9AD76&line=E67E22&point=FFD700&hide_border=true" width="100%" />
 
 </div>
 
