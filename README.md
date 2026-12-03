@@ -72,17 +72,13 @@ API REST desenvolvida com Node.js, JavaScript e Express.
 
 ---
 
-## 🔥 Bonfire — Contribution Activity
+## 🔥 Rest at the Bonfire
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ronaldo-revyy&theme=github-dark&color=C9AD76&line=E67E22&point=FFD700&hide_border=true" width="100%" />
-
+  <img src="https://raw.githubusercontent.com/ronaldo-revyy/ronaldo-revyy/main/bonfire.gif" width="350" alt="Bonfire"/>
 </div>
 
 ---
-
-<div align="center">
 
 # 🔥 BONFIRE LIT 🔥
 
