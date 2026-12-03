@@ -75,7 +75,7 @@ API REST desenvolvida com Node.js, JavaScript e Express.
 ## 🔥 Rest at the Bonfire
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ronaldo-revyy/ronaldo-revyy/main/bonfire.gif" width="350" alt="Bonfire"/>
+  <img src="https://raw.githubusercontent.com/ronaldo-revyy/ronaldo-revyy/main/bonfire%20(1).gif" width="350" alt="Bonfire"/>
 </div>
 
 ---
