@@ -1,8 +1,4 @@
 <div align="center">
-  <img src="./banner-dark-souls.png" width="100%" alt="The Ashen Developer">
-</div>
-
-<div align="center">
 
 # ⚔️ RONALDO MOREIRA ⚔️
 
